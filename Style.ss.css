@@ -1,0 +1,16 @@
+@charset "utf-8";
+
+body {
+	background-color: greenyellow;
+	text-align: center;
+}
+<ul>
+  <li><a href="default.asp">Home</a></li>
+  <li><a href="news.asp">News</a></li>
+  <li><a href="contact.asp">Project</a></li>
+  <li><a href="about.asp">Data App</a></li>
+</ul>
+h1{
+	color:blue;	
+	text-shadow: 2px 2px 5px purple;
+}
